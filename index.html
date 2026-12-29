@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频播放</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        video {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <video 
+        autoplay 
+        muted 
+        loop 
+        controls 
+        playsinline
+        src="https://raw.githubusercontent.com/3472115881/-/main/8936cdd2dab909bc7e61ef257092ba1a.MP4">
+        你的浏览器不支持视频播放
+    </video>
+</body>
+</html>
